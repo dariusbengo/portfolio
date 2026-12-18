@@ -25,6 +25,7 @@ Je m'intéresse particulièrement à :
 
 ### Data et analyse
 - Power BI
+- Apache Superset
 - Excel avancé
 - Databricks
 - Dataiku
@@ -34,6 +35,7 @@ Je m'intéresse particulièrement à :
 - Docker
 - Kafka
 - Elasticsearch
+- Copilot
 
 ### Concepts
 - Machine Learning
@@ -132,19 +134,19 @@ Dashboard interactif analysant les infractions sur la voie publique déclarées 
 
 Technologies :
 
-* Power BI
+- Power BI
 
 Fonctionnalités :
 
-* Heat map des zones de concentration des déclarations
-* Analyse par type d'infraction et par arrondissement
-* Suivi de la répartition des équipes d'intervention
+- Heat map des zones de concentration des déclarations
+- Analyse par type d'infraction et par arrondissement
+- Suivi de la répartition des équipes d'intervention
 
 Résultats :
 
-* Concentration des infractions dans le nord-est parisien
-* 3 types d'infractions dominants : objets abandonnés, graffitis, propreté
-* Recommandations de réaffectation des équipes d'intervention
+- Concentration des infractions dans le nord-est parisien
+- 3 types d'infractions dominants : objets abandonnés, graffitis, propreté
+- Recommandations de réaffectation des équipes d'intervention
 
 ---
 
@@ -154,22 +156,22 @@ Entraînement d'un modèle Word2Vec sur le dataset Kaggle *The Movies Dataset* (
 
 Technologies :
 
-* Python
-* Gensim
-* NLTK
-* Pandas
+- Python
+- Gensim
+- NLTK
+- Pandas
 
 Fonctionnalités :
 
-* Tokenisation et nettoyage des critiques de films
-* Entraînement d'un modèle Word2Vec (vecteurs 100 dimensions, fenêtre de 5 mots, 15 epochs)
-* Recherche des mots les plus similaires à un mot donné
-* Test de similarité sémantique entre termes
-* Analyse vectorielle (combinaisons positives/négatives de concepts)
+- Tokenisation et nettoyage des critiques de films
+- Entraînement d'un modèle Word2Vec (vecteurs 100 dimensions, fenêtre de 5 mots, 15 epochs)
+- Recherche des mots les plus similaires à un mot donné
+- Test de similarité sémantique entre termes
+- Analyse vectorielle (combinaisons positives/négatives de concepts)
 
 Résultat :
 
-* Couverture vocabulaire : 98,80 %
+- Couverture vocabulaire : 98,80 %
 
 ---
 
@@ -180,6 +182,18 @@ Vous pouvez consulter l'ensemble de mes projets et expérimentations data sur mo
 ---
 
 ## Expériences professionnelles
+
+### Data Analyst (Stage) — Nexialog Consulting  
+Mai 2026 - Octobre 2026
+
+- Réalisation de plus d'une quinzaine de dashboards sur Superset optimisant le pilotage de la performance du cabinet
+- Fiabilisation des données financières, commerciales et RH du cabinet via des requêtes SQL
+- Reporting des KPIs auprès du COMEX pour aider à la prise de décisions stratégiques
+- Animation d'ateliers auprès des directeurs de départements pour les initier à la prise en main des dashboards
+
+Outils utilisés : SQL, Apache Superset, Excel, Copilot
+
+---
 
 ### Consultant Data Junior — Vaisselinnov  
 La Courneuve, France
@@ -202,6 +216,14 @@ Paris, France
 
 ---
 
+### Professeur particulier de mathématiques — Complétude  
+Septembre 2024 - Présent
+
+- Conception de parcours d'apprentissage sur-mesure et vulgarisation de concepts mathématiques complexes pour favoriser l'assimilation et l'autonomie des élèves.
+- Suivi individuel de la progression et préparation ciblée aux examens pour une dizaine d'élèves, permettant une amélioration mesurable de leurs résultats.
+
+---
+
 ## Formation académique
 
 Master Big Data, Analyse et Business Intelligence  
@@ -218,6 +240,13 @@ Cours principaux :
 - Statistiques
 - Séries temporelles
 - Data Gouvernance
+
+---
+
+## Certifications
+
+- **Dataiku Core Designer** — Dataiku ([Vérifier le certificat](http://verify.skilljar.com/c/hc2ho5c5jnm5))
+- **TOEIC** — Score : 860 / 990 (Juin 2026)
 
 ---
 
