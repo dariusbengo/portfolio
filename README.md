@@ -225,6 +225,6 @@ Cours principaux :
 
 Email : mailto:bengodarius@hotmail.com  
 GitHub : https://github.com/dariusbengo
-LinkedIn : https://linkedin.coom/in/darius-bengo
+LinkedIn : https://linkedin.com/in/darius-bengo
 
 ---
